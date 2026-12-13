@@ -1,0 +1,15 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/webtile-oss/track/releases/download/v0.1.0/webtile-track_0.1.0_windows_amd64.zip",
+            "bin": [
+                "webtile-track.exe"
+            ],
+            "hash": "1b6325676edcec09ba743878172951cd5981c3f4e0d1f3596a09b80678190c87"
+        }
+    },
+    "homepage": "https://webtile.sh/track/",
+    "license": "MIT",
+    "description": "Single-binary codebase bug-pattern memory and native MCP server."
+}
