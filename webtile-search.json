@@ -1,0 +1,15 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/webtile-oss/search/releases/download/v0.1.0/webtile-search_0.1.0_windows_amd64.zip",
+            "bin": [
+                "webtile-search.exe"
+            ],
+            "hash": "0eafbcd88fb982fe969280f3906e1310cd9575dffe3e59b7198d4294032cc468"
+        }
+    },
+    "homepage": "https://webtile.sh/search/",
+    "license": "MIT",
+    "description": "Single-binary web and vertical search engine and native MCP server."
+}
