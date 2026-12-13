@@ -1,0 +1,15 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/webtile-oss/focus/releases/download/v0.1.0/webtile-focus_0.1.0_windows_amd64.zip",
+            "bin": [
+                "webtile-focus.exe"
+            ],
+            "hash": "7ec751ac9019b37f8e69fed5419bd6cb7c4ebdb65ce9028f51b9da5f7fabc5d0"
+        }
+    },
+    "homepage": "https://webtile.sh/focus/",
+    "license": "MIT",
+    "description": "Single-binary LSP code intelligence and native MCP server."
+}
