@@ -1,12 +1,12 @@
 {
-    "version": "0.1.0",
+    "version": "0.1.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/webtile-oss/focus/releases/download/v0.1.0/webtile-focus_0.1.0_windows_amd64.zip",
+            "url": "https://github.com/webtile-oss/focus/releases/download/v0.1.1/webtile-focus_0.1.1_windows_amd64.zip",
             "bin": [
                 "webtile-focus.exe"
             ],
-            "hash": "7ec751ac9019b37f8e69fed5419bd6cb7c4ebdb65ce9028f51b9da5f7fabc5d0"
+            "hash": "f7475b7cdf3eddb1b8931aeed4df5b621ab21f47328d9cd4c5fa946cabb70af8"
         }
     },
     "homepage": "https://webtile.sh/focus/",
