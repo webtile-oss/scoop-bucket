@@ -1,12 +1,12 @@
 {
-    "version": "0.1.0",
+    "version": "0.1.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/webtile-oss/scrape/releases/download/v0.1.0/webtile-scrape_0.1.0_windows_amd64.zip",
+            "url": "https://github.com/webtile-oss/scrape/releases/download/v0.1.1/webtile-scrape_0.1.1_windows_amd64.zip",
             "bin": [
                 "webtile-scrape.exe"
             ],
-            "hash": "a351caaceae294ea8ceeb7bd3e90a02855f88b23df240d4c701f78c67adf3335"
+            "hash": "e4a324871f552092ba4e0188a1edf9c0c4b7ca6491ff3ddd37e26f0c19debcd1"
         }
     },
     "homepage": "https://webtile.sh/scrape/",
