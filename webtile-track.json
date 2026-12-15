@@ -1,12 +1,12 @@
 {
-    "version": "0.1.0",
+    "version": "0.1.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/webtile-oss/track/releases/download/v0.1.0/webtile-track_0.1.0_windows_amd64.zip",
+            "url": "https://github.com/webtile-oss/track/releases/download/v0.1.1/webtile-track_0.1.1_windows_amd64.zip",
             "bin": [
                 "webtile-track.exe"
             ],
-            "hash": "1b6325676edcec09ba743878172951cd5981c3f4e0d1f3596a09b80678190c87"
+            "hash": "7196b2abafe9cce770d76a6b8f3de5b6e33eb350c42b89927d8341a2e16eff50"
         }
     },
     "homepage": "https://webtile.sh/track/",
