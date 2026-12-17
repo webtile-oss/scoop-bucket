@@ -1,12 +1,12 @@
 {
-    "version": "0.1.2",
+    "version": "0.1.3",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/webtile-oss/search/releases/download/v0.1.2/webtile-search_0.1.2_windows_amd64.zip",
+            "url": "https://github.com/webtile-oss/search/releases/download/v0.1.3/webtile-search_0.1.3_windows_amd64.zip",
             "bin": [
                 "webtile-search.exe"
             ],
-            "hash": "b7064c26a6ef65eabe9594751c0548a93a80c4a32df9d6948d7908b2fca21e3e"
+            "hash": "ae7ad20b933c65182b80efde68519a8fdb4033dc3067af28feaf43b1ca7e369a"
         }
     },
     "homepage": "https://webtile.sh/search/",
